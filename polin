@@ -1,0 +1,6 @@
+name=input("enter the name")
+reverse=(name[::-1])
+if reverse==name:
+    print("the given name is pali")
+else:
+    print("the given not pali")

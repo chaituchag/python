@@ -1,0 +1,13 @@
+num1=int(input("enter the number 1:"))
+num2=int(input("enter the number 2:"))
+operation=input("enter the operation")
+if operation=="+":
+    print("the given number is addition :",num1+num2)
+elif operation=="-":
+    print("the given number is the subtraction",num1-num2)
+elif operation=="*":
+    print(f"the given {num1} of     {num2}the muliplication {num1*num2}")
+elif operation=="/":
+    print("the given number is the division")
+else:
+    print("the given num is invalid")

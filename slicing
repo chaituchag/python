@@ -1,0 +1,16 @@
+# # vowels=(input("enter the word"))
+# # a=vowels.count("a")
+# # e=vowels.count("e")
+# # i=vowels.count("i")
+# # o=vowels.count("o")
+# # u=vowels.count("u")
+# # print(f"the given vowels are{a+e+i+o+u}in
+# # chag=input("enter the string ")
+# # print(f"given input string  {chag[::-2]}")g
+# gim=(input("given inter "))
+# name="chaganti"
+# print(len(gim+name))
+name="chaganti"
+print(f'{name}\\;s')
+
+

@@ -1,0 +1,24 @@
+chaitu=input("enter the value")
+x,y,z=chaitu.split(",")
+num1=int(x)
+num2=int(y)
+num3=int(z)
+bigger=0
+
+if num1>num2:
+    if num1>num3:
+        bigger =num1
+    else:
+        bigger=num3
+elif num2>num1:
+    if num2>num3:
+       bigger=num2
+    else:
+       bigger=num3
+elif num3>num1:
+    if num3>num2:
+        bigger=num3
+    else:
+        bigger=num1 
+
+print(bigger)  

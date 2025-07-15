@@ -1,0 +1,118 @@
+# #alice age convert
+
+#  name=input("enter the name: ")
+#  age=int(input("enter the age: "))
+#  turn_hunred=2025+(100-age)
+#  print(" turn into ",turn_hunred)
+
+
+# # #swap with two numbers
+
+# a=int(input("enter the number: "))
+# b=int(input("enter the number: "))
+# a=a+b
+# a=a-b
+# print("swaped two numbers",a,b)
+
+# ### arthemetic operations
+# a=(int(input("enter the number :")))
+# b=(int(input("enter the number :")))
+# print("addition:",a+b,"subtraction:",a-b,"multiplication:",a*b,"division:",a/b,"moduloo:",a%b,"floordiv:",a//b,"power:",a**b)
+
+# ### {area and perimeter of the rectangle}
+# a=int(input("enter the area of reactangle:"))
+# b=int(input("enter the perimeter of reactangle:"))
+# area=a*b
+# perimeter=2*(a+b)
+# print("area and perimeter",area,perimeter)
+
+
+# ## fahrenheat celcius..
+
+# celcious=int(input("enter the celcious:"))
+# F=(9/5*celcious+32)
+# print(" celcious convert to fa",F)
+
+
+# # ###simple interest formula
+
+# amount=int(input("enter the money:"))
+# rate_of_int=int(input("enter the inmterest:"))
+# time=int(input("enter the time:"))
+# simple_intrest=(amount*rate_of_int*time)/100
+# print("enter the simple interest of money:",simple_intrest)
+
+
+# # ### hours into minutes
+
+
+# minutes=int(input("enter the minutes: "))
+# hour=(minutes//60)
+# minute=minutes%60
+# print(hour,minute,sep=":")
+
+# # ### natural numbers
+
+
+# N=int(input("enter the natural number:"))
+# sum=(N*(N+1))/2
+# print(sum)
+
+
+# ### square and cube
+
+# a=int(input("enter th enumber:"))
+# b=int(input("enter th enumber:"))
+# square=a**2
+# cube=b**3
+# print("suare,cube",square,cube)
+
+# num=int(input())
+# last=num%10 #4
+# rem=num//10 #23
+# num=last
+# last=num%10
+# print(last,rem)
+
+
+
+
+
+
+
+
+
+
+
+# num=123
+# last=num%10 #3
+# rem=num//10 #12
+# a=last #3
+# last2=rem%10 #2
+# rem2=rem//10 #1
+# b=last2 #2
+# last3=rem2%10#1
+# rem3=rem2//10#0
+# c=last3
+# print(a+b+c)
+
+
+# num=int(input())
+# last=num%10
+# rem=num//10
+# a=last
+# last2=rem%10 #23
+# rem2=rem//10 #2
+# b=last2 #2
+# # last3=rem2%10
+# # rem3=rem2//10
+# # c=last3
+# print(a,b)
+num=int(input())#234
+last=num%10
+rem=num//10
+a=last
+last2=rem%10
+rem2=rem//10
+b=last2
+print(a,b)

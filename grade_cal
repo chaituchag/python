@@ -1,0 +1,17 @@
+math=int(input("enter the mark of maths "))
+engl=int(input("enter the mark of english "))
+telu=int(input("enter the mark of telugu "))
+total_mark=math+engl+telu
+average=total_mark/3
+persentage=(total_mark*300)/100
+grade=""
+if average>90:
+   print(f"the given grade is{persentage} A and,{total_mark},{average}")
+elif average>80:
+   print("the given grade is B")
+elif average>70:
+   print(f"the given grade is C\n{persentage}")
+else:
+   print("the given grade is fail")
+
+

@@ -1,0 +1,66 @@
+#program==1
+
+name=str(input())
+greet="Hello"
+print(greet,name,sep=",",end="!")
+
+#program==2
+
+num=int(input())
+covert=float(num)
+print(covert)
+
+# program==3 
+
+word=(input())
+first=word[0]
+last=word[-1]
+print(first,last)
+
+
+# # program==4
+
+
+name=input()
+fthree=name[0:3]
+print(fthree) 
+
+# program==5
+
+string=input()
+last_3=string[-3:]
+print(last_3)
+
+# program==6
+
+name=input()
+sub=name[2:6]
+print(sub)
+
+#program==7
+
+name=input()
+extract2=name[1::2]
+print(extract2)
+
+#program==8
+
+string=input()
+reverse=string[::-1]
+print(reverse)
+
+
+# #program==11
+
+num=float(input())
+convert=int(num)
+print(convert)
+
+# program==12
+#indexing of charecter
+
+name=input()
+letter=input()
+numbering=name.index(letter)
+print(numbering)
+

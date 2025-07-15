@@ -1,0 +1,11 @@
+money=int( input("enter the money:"))
+if money<=1000:
+    print("u can buy ur favourate dish")
+    if money<=500:
+       print("we have limited money")
+    else:
+        print("please think about it")
+elif money <=1600:
+    print("u cn able to spend with ur friend also")
+else:
+    print("sorry u dont have money")
